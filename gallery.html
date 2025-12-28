@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tamar Nasidze - Gallery of performances, studio sessions, and artistic moments">
+    <title>Gallery - Tamar Nasidze</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="gallery-styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">NASIDZE</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Gallery</h1>
+            <p>Moments from the studio, performances, and creative process</p>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Studio Images -->
+                <div class="gallery-item">
+                    <img src="https://www.nasidze.com/uploads/1/3/4/0/134063145/editor/studio-2.jpg" alt="Studio session" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Studio Session</h3>
+                        <p>Working on experimental compositions</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://www.nasidze.com/uploads/1/3/4/0/134063145/published/studio-3.jpg" alt="Studio setup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Studio Setup</h3>
+                        <p>Production environment</p>
+                    </div>
+                </div>
+
+                <!-- Placeholder images with gradients -->
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M9 18V5l12-2v13"></path>
+                            <circle cx="6" cy="18" r="3"></circle>
+                            <circle cx="18" cy="16" r="3"></circle>
+                        </svg>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Live Performance</h3>
+                        <p>Electronic music set</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"></path>
+                        </svg>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Conducting</h3>
+                        <p>Choir rehearsal</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Sound Installation</h3>
+                        <p>Interactive audio art</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Recording Session</h3>
+                        <p>Vocal tracking</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item gallery-item-wide">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Ensemble Performance</h3>
+                        <p>Collaborative project</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                        </svg>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Mix Session</h3>
+                        <p>Final touches</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M12 20v-6M6 20V10M18 20V4"></path>
+                        </svg>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Workshop</h3>
+                        <p>Teaching production techniques</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YouTube Embed Section -->
+    <section class="video-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Video</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="video-grid">
+                <div class="video-placeholder">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                    <p>Visit my <a href="https://www.youtube.com/channel/UCF3ZAjbA_KUM333OgHew93A" target="_blank" rel="noopener">YouTube channel</a> for videos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>NASIDZE</h3>
+                    <p>Music Producer | Conductor | Sound Artist</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="work.html">Work</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="https://soundcloud.com/tamo-nasidze" target="_blank" rel="noopener" aria-label="SoundCloud">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M1.175 12.225c-.051 0-.094.046-.101.1l-.233 2.154.233 2.105c.007.058.05.098.101.098.05 0 .09-.04.099-.098l.255-2.105-.27-2.154c0-.057-.045-.1-.09-.1m-.899.828c-.05 0-.09.04-.099.098l-.157 1.327.157 1.251c0 .057.045.1.09.1.05 0 .099-.043.099-.1l.176-1.251-.176-1.327c0-.057-.05-.098-.09-.098m1.83-.623c-.059 0-.113.053-.12.111l-.21 1.949.21 1.863c.007.057.061.111.12.111s.112-.054.12-.111l.238-1.863-.238-1.949c-.008-.057-.061-.111-.12-.111m.92-.155c-.066 0-.122.06-.13.127l-.19 2.102.19 2.019c.008.066.064.126.13.126.065 0 .119-.06.129-.126l.216-2.019-.216-2.102c-.01-.066-.064-.127-.13-.127m.964.05c-.074 0-.138.066-.145.137l-.163 2.053.163 1.97c.007.073.067.139.143.139.074 0 .137-.066.145-.139l.189-1.97-.189-2.053c-.01-.071-.071-.137-.145-.137m1.063 0c-.082 0-.15.071-.159.148l-.141 1.999.141 1.92c.009.077.077.147.159.147.081 0 .149-.07.158-.147l.16-1.92-.16-2c-.009-.076-.077-.147-.158-.147m1.065.07c-.09 0-.164.078-.173.166l-.116 1.93.116 1.863c.009.088.083.165.173.165s.163-.077.173-.165l.134-1.863-.134-1.93c-.01-.088-.084-.166-.173-.166m1.063.11c-.098 0-.183.09-.19.186l-.1 1.818.1 1.792c.007.096.092.187.19.187.098 0 .184-.09.19-.187l.116-1.792-.116-1.818c-.006-.095-.092-.186-.19-.186m1.07.096c-.107 0-.199.097-.207.204l-.074 1.713.074 1.72c.008.107.1.203.207.203.107 0 .201-.096.209-.203l.084-1.72-.084-1.713c-.008-.107-.102-.204-.21-.204m1.06.086c-.115 0-.212.104-.22.217l-.055 1.628.055 1.649c.008.113.105.218.22.218.113 0 .211-.105.22-.218l.063-1.649-.063-1.628c-.009-.113-.107-.217-.22-.217m1.064.068c-.124 0-.23.113-.239.236l-.031 1.56.031 1.579c.009.123.115.235.239.235.123 0 .229-.112.238-.235l.039-1.579-.039-1.56c-.009-.123-.115-.236-.238-.236m1.063.051c-.132 0-.247.119-.256.251l-.01 1.509.01 1.527c.009.132.124.25.256.25.131 0 .245-.118.254-.25l.017-1.527-.017-1.509c-.009-.132-.123-.251-.254-.251m1.06.032c-.14 0-.257.126-.265.266v3.002c.008.14.125.265.265.265.139 0 .256-.125.264-.265v-3.002c-.008-.14-.125-.266-.264-.266m1.059.014c-.147 0-.27.132-.278.28v2.954c.008.148.131.281.278.281.146 0 .269-.133.277-.281v-2.954c-.008-.148-.131-.28-.277-.28m1.056-.013c-.155 0-.286.139-.294.293v2.968c.008.154.139.292.294.292.154 0 .285-.138.293-.292v-2.968c-.008-.154-.139-.293-.293-.293m1.05-.069c-.163 0-.3.145-.309.308v3.045c.009.163.146.308.309.308.162 0 .299-.145.308-.308v-3.045c-.009-.163-.146-.308-.308-.308m1.044-.151c-.17 0-.313.152-.322.321v3.348c.009.169.152.32.322.32.169 0 .312-.151.32-.32v-3.348c-.008-.169-.151-.321-.32-.321"></path>
+                            </svg>
+                        </a>
+                        <a href="https://www.youtube.com/channel/UCF3ZAjbA_KUM333OgHew93A" target="_blank" rel="noopener" aria-label="YouTube">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                        <a href="https://open.spotify.com/artist/57nhB1TdikMhjfOR1m9UIu" target="_blank" rel="noopener" aria-label="Spotify">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Tamar Nasidze. All rights reserved.</p>
+                <p><em>Collaboration by Claude</em></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

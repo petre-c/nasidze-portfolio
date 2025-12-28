@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tamar Nasidze's work - Music production, conducting, and sound art projects">
+    <title>Work - Tamar Nasidze</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="work-styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">NASIDZE</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="work.html" class="nav-link active">Work</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>My Work</h1>
+            <p>Exploring sound through production, conducting, and artistic experimentation</p>
+        </div>
+    </section>
+
+    <!-- Work Categories -->
+    <section class="work-categories">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">All</button>
+                <button class="tab-btn" data-category="production">Production</button>
+                <button class="tab-btn" data-category="conducting">Conducting</button>
+                <button class="tab-btn" data-category="sound-art">Sound Art</button>
+                <button class="tab-btn" data-category="collaboration">Collaborations</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Grid -->
+    <section class="work-showcase">
+        <div class="container">
+            <div class="work-grid-showcase">
+                <!-- Production Work -->
+                <article class="work-card" data-category="production">
+                    <div class="work-card-image">
+                        <div class="work-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path d="M9 18V5l12-2v13"></path>
+                                <circle cx="6" cy="18" r="3"></circle>
+                                <circle cx="18" cy="16" r="3"></circle>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-category">Production</span>
+                        <h3>Archetypes</h3>
+                        <p>An experimental electronic composition blending traditional Georgian musical elements with modern production techniques and synthesized soundscapes.</p>
+                        <a href="https://soundcloud.com/tamo-nasidze/archetypes" target="_blank" rel="noopener" class="work-link">Listen on SoundCloud →</a>
+                    </div>
+                </article>
+
+                <article class="work-card" data-category="production">
+                    <div class="work-card-image">
+                        <div class="work-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-category">Production</span>
+                        <h3>Experimental EP Series</h3>
+                        <p>A collection of experimental electronic tracks exploring the intersection of ambient, drone, and deconstructed club music.</p>
+                        <a href="https://soundcloud.com/tamo-nasidze" target="_blank" rel="noopener" class="work-link">Explore More →</a>
+                    </div>
+                </article>
+
+                <!-- Conducting Work -->
+                <article class="work-card" data-category="conducting">
+                    <div class="work-card-image">
+                        <div class="work-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-category">Conducting</span>
+                        <h3>Georgian Chant Ensemble</h3>
+                        <p>Ten years of leading a traditional Georgian Chant choir, exploring the rich polyphonic heritage of Georgian sacred music.</p>
+                        <div class="work-details">
+                            <span>Duration: 10 years</span>
+                            <span>Focus: Traditional Polyphony</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card" data-category="conducting">
+                    <div class="work-card-image">
+                        <div class="work-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-category">Conducting</span>
+                        <h3>Academic Conducting Studies</h3>
+                        <p>Formal training in choir conducting at Tbilisi State Conservatoire, specializing in classical and contemporary choral repertoire.</p>
+                        <div class="work-details">
+                            <span>Institution: Tbilisi State Conservatoire</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sound Art -->
+                <article class="work-card" data-category="sound-art">
+                    <div class="work-card-image">
+                        <div class="work-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-category">Sound Art</span>
+                        <h3>Sonic Installations</h3>
+                        <p>Immersive sound art installations exploring spatial audio, field recordings, and the intersection of technology and traditional instruments.</p>
+                    </div>
+                </article>
+
+                <article class="work-card" data-category="sound-art">
+                    <div class="work-card-image">
+                        <div class="work-placeholder" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-category">Sound Art</span>
+                        <h3>Experimental Sound Research</h3>
+                        <p>Research-based sound projects investigating the boundaries between music, noise, and silence in contemporary art contexts.</p>
+                    </div>
+                </article>
+
+                <!-- Collaborations -->
+                <article class="work-card" data-category="collaboration">
+                    <div class="work-card-image">
+                        <div class="work-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path d="M12 20v-6M6 20V10M18 20V4"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-category">Collaboration</span>
+                        <h3>Band Projects</h3>
+                        <p>Collaborative work with various alternative rock, pop, and jazz ensembles, contributing vocals and instrumental performances.</p>
+                        <div class="work-details">
+                            <span>Genres: Alternative Rock, Pop, Jazz</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="work-card" data-category="collaboration production">
+                    <div class="work-card-image">
+                        <div class="work-placeholder" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="work-card-content">
+                        <span class="work-category">Collaboration</span>
+                        <h3>Production Workshops</h3>
+                        <p>Collaborative songwriting and music production projects developed during studies at Creative Education Studio.</p>
+                        <div class="work-details">
+                            <span>Focus: Songwriting & Production</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Interested in Collaboration?</h2>
+                <p>I'm always open to new projects and creative partnerships</p>
+                <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>NASIDZE</h3>
+                    <p>Music Producer | Conductor | Sound Artist</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="work.html">Work</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="https://soundcloud.com/tamo-nasidze" target="_blank" rel="noopener" aria-label="SoundCloud">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M1.175 12.225c-.051 0-.094.046-.101.1l-.233 2.154.233 2.105c.007.058.05.098.101.098.05 0 .09-.04.099-.098l.255-2.105-.27-2.154c0-.057-.045-.1-.09-.1m-.899.828c-.05 0-.09.04-.099.098l-.157 1.327.157 1.251c0 .057.045.1.09.1.05 0 .099-.043.099-.1l.176-1.251-.176-1.327c0-.057-.05-.098-.09-.098m1.83-.623c-.059 0-.113.053-.12.111l-.21 1.949.21 1.863c.007.057.061.111.12.111s.112-.054.12-.111l.238-1.863-.238-1.949c-.008-.057-.061-.111-.12-.111m.92-.155c-.066 0-.122.06-.13.127l-.19 2.102.19 2.019c.008.066.064.126.13.126.065 0 .119-.06.129-.126l.216-2.019-.216-2.102c-.01-.066-.064-.127-.13-.127m.964.05c-.074 0-.138.066-.145.137l-.163 2.053.163 1.97c.007.073.067.139.143.139.074 0 .137-.066.145-.139l.189-1.97-.189-2.053c-.01-.071-.071-.137-.145-.137m1.063 0c-.082 0-.15.071-.159.148l-.141 1.999.141 1.92c.009.077.077.147.159.147.081 0 .149-.07.158-.147l.16-1.92-.16-2c-.009-.076-.077-.147-.158-.147m1.065.07c-.09 0-.164.078-.173.166l-.116 1.93.116 1.863c.009.088.083.165.173.165s.163-.077.173-.165l.134-1.863-.134-1.93c-.01-.088-.084-.166-.173-.166m1.063.11c-.098 0-.183.09-.19.186l-.1 1.818.1 1.792c.007.096.092.187.19.187.098 0 .184-.09.19-.187l.116-1.792-.116-1.818c-.006-.095-.092-.186-.19-.186m1.07.096c-.107 0-.199.097-.207.204l-.074 1.713.074 1.72c.008.107.1.203.207.203.107 0 .201-.096.209-.203l.084-1.72-.084-1.713c-.008-.107-.102-.204-.21-.204m1.06.086c-.115 0-.212.104-.22.217l-.055 1.628.055 1.649c.008.113.105.218.22.218.113 0 .211-.105.22-.218l.063-1.649-.063-1.628c-.009-.113-.107-.217-.22-.217m1.064.068c-.124 0-.23.113-.239.236l-.031 1.56.031 1.579c.009.123.115.235.239.235.123 0 .229-.112.238-.235l.039-1.579-.039-1.56c-.009-.123-.115-.236-.238-.236m1.063.051c-.132 0-.247.119-.256.251l-.01 1.509.01 1.527c.009.132.124.25.256.25.131 0 .245-.118.254-.25l.017-1.527-.017-1.509c-.009-.132-.123-.251-.254-.251m1.06.032c-.14 0-.257.126-.265.266v3.002c.008.14.125.265.265.265.139 0 .256-.125.264-.265v-3.002c-.008-.14-.125-.266-.264-.266m1.059.014c-.147 0-.27.132-.278.28v2.954c.008.148.131.281.278.281.146 0 .269-.133.277-.281v-2.954c-.008-.148-.131-.28-.277-.28m1.056-.013c-.155 0-.286.139-.294.293v2.968c.008.154.139.292.294.292.154 0 .285-.138.293-.292v-2.968c-.008-.154-.139-.293-.293-.293m1.05-.069c-.163 0-.3.145-.309.308v3.045c.009.163.146.308.309.308.162 0 .299-.145.308-.308v-3.045c-.009-.163-.146-.308-.308-.308m1.044-.151c-.17 0-.313.152-.322.321v3.348c.009.169.152.32.322.32.169 0 .312-.151.32-.32v-3.348c-.008-.169-.151-.321-.32-.321"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Tamar Nasidze. All rights reserved.</p>
+                <p><em>Collaboration by Claude</em></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="work-script.js"></script>
+</body>
+</html>
